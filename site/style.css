@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 40px 40px;
+  background: #34495e;
+  color: #bdc3c7;
+  font: 20px/1.45 "Open Sans", Helvetica, Verdana, sans-serif;
+}
+
+header a {
+  color: #95a5a6;
+  font-size: clamp(26px, 6vw, 64px);
+  text-decoration: none;
+}
+
+.tiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  padding-top: 10px;
+}
+
+.tile {
+  color: inherit;
+  text-decoration: none;
+}
+
+.frame {
+  display: flex;
+  align-items: center;
+  width: 212px;
+  height: 212px;
+  padding: 3px;
+  border: 5px solid #7f8c8d;
+  border-radius: 8px;
+}
+
+.tile:hover .frame,
+.tile:focus-visible .frame {
+  border-color: #f1c40f;
+}
+
+.frame img {
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+}
+
+.wordmark {
+  padding: 5px;
+  color: #f1c40f;
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+.caption {
+  display: block;
+  padding: 8px 6px;
+}
+
+.article {
+  max-width: 55em;
+  margin: 0 auto;
+  padding-top: 10px;
+  overflow-wrap: break-word;
+}
+
+.article h1 {
+  line-height: 1.2;
+}
+
+.article a {
+  color: #8ecbff;
+}
+
+footer {
+  text-align: center;
+}
+
+.email {
+  margin: 0;
+  padding: 60px 0 45px;
+  color: #f39c12;
+  font-size: 24px;
+  overflow-wrap: break-word;
+}
+
+.coffee {
+  width: 217px;
+  height: 60px;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 0 16px 24px;
+  }
+}
